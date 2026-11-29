@@ -48,7 +48,7 @@ int main() {
 	char choice_a, choice_b, choice_c, exitinput;
 	char charinput1,charinput2,charinput3;
 	int intinput1, intinput2, intinput3;
-	double doubleinput1, doubleinput2, doubleinput3;
+	double doubleinput1, doubleinput2, doubleinput3,doubleinput4;
 	string stringinput,headerprefix,headersuffix;
 	cout << setw(32) << "CAFULI 4-IN-1 CALCULATOR" << "\n";
 	do {
@@ -213,16 +213,120 @@ int main() {
 							}
 							break;
 						case 's':
+							if (choice_b == 'A') {
+								cout << headerprefixstrings[1] << " SQUARE:" << "\n";
+								cout << "\n" << "Enter the square's side>";
+								cin >> doubleinput1;
+								cout << "="<< Area(choice_c, doubleinput1) << "\n";
+							} else if (choice_b == 'P') {
+								cout << headerprefixstrings[0] << " SQUARE:" << "\n";
+								cout << "\n" << "Enter the square's side>";
+								cin >> doubleinput1;
+								cout << "="<< Perimeter(choice_c, doubleinput1) << "\n";
+							} else {
+								cout << displaystrings[1] << "\n";
+							}
 							break;
 						case 'r':
+							if (choice_b == 'A') {
+								cout << headerprefixstrings[1] << " RECTANGLE:" << "\n";
+								cout << "\n" << "Enter the rectangle's length>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the rectangle's width>";
+								cin >> doubleinput2;
+								cout << "="<< Area(choice_c, doubleinput1, doubleinput2) << "\n";
+							} else if (choice_b == 'P') {
+								cout << headerprefixstrings[0] << " RECTANGLE:" << "\n";
+								cout << "\n" << "Enter the rectangle's length>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the rectangle's width>";
+								cin >> doubleinput2;
+								cout << "="<< Perimeter(choice_c, doubleinput1, doubleinput2) << "\n";
+							} else {
+								cout << displaystrings[1] << "\n";
+							}
 							break;
 						case 'p':
+							if (choice_b == 'A') {
+								cout << headerprefixstrings[1] << " PARALLELOGRAM:" << "\n";
+								cout << "\n" << "Enter the parallelogram's base>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the parallelogram's height>";
+								cin >> doubleinput2;
+								cout << "="<< Area(choice_c, doubleinput1, doubleinput2) << "\n";
+							} else if (choice_b == 'P') {
+								cout << headerprefixstrings[0] << " PARALLELOGRAM:" << "\n";
+								cout << "\n" << "Enter the parallelogram's length>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the parallelogram's width>";
+								cin >> doubleinput2;
+								cout << "="<< Perimeter(choice_c, doubleinput1, doubleinput2) << "\n";
+							} else {
+								cout << displaystrings[1] << "\n";
+							}
 							break;
-						case 'P':
+						case 't':
+							if (choice_b == 'A') {
+								cout << headerprefixstrings[1] << " TRIANGLE:" << "\n";
+								cout << "\n" << "Enter the triangle's base>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the triangle's height>";
+								cin >> doubleinput2;
+								cout << "="<< Area(choice_c, doubleinput1, doubleinput2) << "\n";
+							} else if (choice_b == 'P') {
+								cout << headerprefixstrings[0] << " TRIANGLE:" << "\n";
+								cout << "\n" << "Enter the triangle's side a>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the triangle's side b>";
+								cin >> doubleinput2;
+								cout << "\n" << "Enter the triangle's side c>";
+								cin >> doubleinput3;
+								cout << "="<< Perimeter(choice_c, doubleinput1, doubleinput2, doubleinput3) << "\n";
+							} else {
+								cout << displaystrings[1] << "\n";
+							}
 							break;
 						case 'T':
+							if (choice_b == 'A') {
+								cout << headerprefixstrings[1] << " TRAPEZOID:" << "\n";
+								cout << "\n" << "Enter the trapezoid's side a>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the trapezoid's side b>";
+								cin >> doubleinput2;
+								cout << "\n" << "Enter the trapezoid's height>";
+								cin >> doubleinput3;
+								cout << "="<< Area(choice_c, doubleinput1, doubleinput2, doubleinput3) << "\n";
+							} else if (choice_b == 'P') {
+								cout << headerprefixstrings[0] << " TRAPEZOID:" << "\n";
+								cout << "\n" << "Enter the trapezoid's side a>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the trapezoid's side b>";
+								cin >> doubleinput2;
+								cout << "\n" << "Enter the trapezoid's side c>";
+								cin >> doubleinput3;
+								cout << "\n" << "Enter the trapezoid's side d>";
+								cin >> doubleinput4;
+								cout << "="<< Perimeter(choice_c, doubleinput1, doubleinput2, doubleinput3, doubleinput4) << "\n";
+							} else {
+								cout << displaystrings[1] << "\n";
+							}
 							break;
 						case 'R':
+							if (choice_b == 'A') {
+								cout << headerprefixstrings[1] << " RHOMBUS:" << "\n";
+								cout << "\n" << "Enter the rhombus's diagonal a>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the rhombus's diagonal b>";
+								cin >> doubleinput2;
+								cout << "="<< Area(choice_c, doubleinput1, doubleinput2) << "\n";
+							} else if (choice_b == 'P') {
+								cout << headerprefixstrings[0] << " RHOMBUS:" << "\n";
+								cout << "\n" << "Enter the rhombus's side>";
+								cin >> doubleinput1;
+								cout << "="<< Perimeter(choice_c, doubleinput1) << "\n";
+							} else {
+								cout << displaystrings[1] << "\n";
+							}
 							break;
 						default:
 							cout << displaystrings[1] << "\n";
