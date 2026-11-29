@@ -10,7 +10,7 @@ const double pi = 3.14159265359;
 const string hexdigits = "0123456789ABCDEF";
 const string displaystrings[] = {"Enter your choice>","ERROR: INVALID INPUT!","Would you like to exit? (Y/N)>"};
 const string headerstrings[] = {"MAIN MENU:","BASIC ARITHMETIC:","GEOMETRY:","TRIGONOMETRY:","NUMBER SYSTEMS:",};
-const string headerprefixstrings[] = {"PERIMETER OF", "AREA OF", "VOLUME OF", "SURFACE AREA OF"};
+const string headerprefixstrings[] = {"PERIMETER OF", "AREA OF", "VOLUME OF", "SURFACE AREA OF","BINARY TO","OCTAL TO","DECIMAL TO","HEXADECIMAL TO"};
 const string headersuffixstrings[] = {" (RADIANS):", " (DEGREES):"};
 
 //PROTO FUNCTIONS
@@ -49,7 +49,7 @@ int main() {
 	char charinput1,charinput2,charinput3;
 	int intinput1, intinput2, intinput3;
 	double doubleinput1, doubleinput2, doubleinput3;
-	string headerprefix,headersuffix;
+	string stringinput,headerprefix,headersuffix;
 	cout << setw(32) << "CAFULI 4-IN-1 CALCULATOR" << "\n";
 	do {
 		cout << "--------------------------------" << "\n";
@@ -198,11 +198,52 @@ int main() {
 					default:
 						cout << displaystrings[1] << "\n";
 						break;
-					if (choice_b == 'P' || choice_b == 'A') {
-						//Code
+				}
+				if (choice_b == 'P' || choice_b == 'A') {
+					cout << "--------------------------------" << "\n";
+					switch(choice_c) {
+						case 'c':
+							if (choice_b == 'A') {
+								cout << headerprefixstrings[1] << " CIRCLE:" << "\n";
+								cout << "\n" << "Enter the circle's diameter>";
+								cin >> doubleinput1;
+								cout << "="<< Area(choice_c, doubleinput1/2) << "\n";
+							} else {
+								cout << displaystrings[1] << "\n";
+							}
+							break;
+						case 's':
+							break;
+						case 'r':
+							break;
+						case 'p':
+							break;
+						case 'P':
+							break;
+						case 'T':
+							break;
+						case 'R':
+							break;
+						default:
+							cout << displaystrings[1] << "\n";
+							break;
 					}
-					if (choice_b == 'V' || choice_b == 'S') {
-						//Code
+				}
+				if (choice_b == 'V' || choice_b == 'S') {
+					cout << "--------------------------------" << "\n";
+					switch(choice_c) {
+						case 'c':
+						case 's':
+						case 'r':
+						case 'n':
+						case 'p':
+						case 'P':
+						case 'C':
+						case 'h':
+						case 'e':
+						default:
+							cout << displaystrings[1] << "\n";
+							break;
 					}
 				}
 				break;
@@ -337,6 +378,30 @@ int main() {
 						cout << "[H] - Convert to Hexadecimal" << "\n";
 						cout << "\n" << "What are you converting to?>";
 						cin >> choice_c;
+						cout << "--------------------------------" << "\n";
+						switch(choice_c) {
+							case 'O':
+								cout << headerprefixstrings[4] << " OCTAL:" << "\n";
+								cout << "\n" << "Enter your number>";
+								cin >> intinput1;
+								cout << "="<< BinaryToOctal(intinput1) << "\n";
+								break;
+							case 'D':
+								cout << headerprefixstrings[4] << " DECIMAL:" << "\n";
+								cout << "\n" << "Enter your number>";
+								cin >> intinput1;
+								cout << "="<< BinaryToDecimal(intinput1) << "\n";
+								break;
+							case 'H':
+								cout << headerprefixstrings[4] << " HEXADECIMAL:" << "\n";
+								cout << "\n" << "Enter your number>";
+								cin >> intinput1;
+								cout << "="<< BinaryToHexadecimal(intinput1) << "\n";
+								break;
+							default:
+								cout << displaystrings[1] << "\n";
+								break;
+						}
 						break;
 					case 'O':
 						cout << "CONVERT OCTAL NUMBER:" << "\n";
@@ -345,6 +410,30 @@ int main() {
 						cout << "[H] - Convert to Hexadecimal" << "\n";
 						cout << "\n" << "What are you converting to?>";
 						cin >> choice_c;
+						cout << "--------------------------------" << "\n";
+						switch(choice_c) {
+							case 'B':
+								cout << headerprefixstrings[5] << " BINARY:" << "\n";
+								cout << "\n" << "Enter your number>";
+								cin >> intinput1;
+								cout << "="<< OctalToBinary(intinput1) << "\n";
+								break;
+							case 'D':
+								cout << headerprefixstrings[5] << " DECIMAL:" << "\n";
+								cout << "\n" << "Enter your number>";
+								cin >> intinput1;
+								cout << "="<< OctalToDecimal(intinput1) << "\n";
+								break;
+							case 'H':
+								cout << headerprefixstrings[5] << " HEXADECIMAL:" << "\n";
+								cout << "\n" << "Enter your number>";
+								cin >> intinput1;
+								cout << "="<< OctalToHexadecimal(intinput1) << "\n";
+								break;
+							default:
+								cout << displaystrings[1] << "\n";
+								break;
+						}
 						break;
 					case 'D':
 						cout << "CONVERT DECIMAL NUMBER:" << "\n";
@@ -353,6 +442,30 @@ int main() {
 						cout << "[H] - Convert to Hexadecimal" << "\n";
 						cout << "\n" << "What are you converting to?>";
 						cin >> choice_c;
+						cout << "--------------------------------" << "\n";
+						switch(choice_c) {
+							case 'B':
+								cout << headerprefixstrings[6] << " BINARY:" << "\n";
+								cout << "\n" << "Enter your number>";
+								cin >> intinput1;
+								cout << "="<< DecimalToBinary(intinput1) << "\n";
+								break;
+							case 'O':
+								cout << headerprefixstrings[6] << " OCTAL:" << "\n";
+								cout << "\n" << "Enter your number>";
+								cin >> intinput1;
+								cout << "="<< DecimalToOctal(intinput1) << "\n";
+								break;
+							case 'H':
+								cout << headerprefixstrings[6] << " HEXADECIMAL:" << "\n";
+								cout << "\n" << "Enter your number>";
+								cin >> intinput1;
+								cout << "="<< DecimalToHexadecimal(intinput1) << "\n";
+								break;
+							default:
+								cout << displaystrings[1] << "\n";
+								break;
+						}
 						break;
 					case 'H':
 						cout << "CONVERT HEXADECIMAL NUMBER:" << "\n";
@@ -361,6 +474,30 @@ int main() {
 						cout << "[D] - Convert to Decimal" << "\n";
 						cout << "\n" << "What are you converting to?>";
 						cin >> choice_c;
+						cout << "--------------------------------" << "\n";
+						switch(choice_c) {
+							case 'B':
+								cout << headerprefixstrings[7] << " BINARY:" << "\n";
+								cout << "\n" << "Enter your number>";
+								cin >> stringinput;
+								cout << "="<< HexadecimalToBinary(stringinput) << "\n";
+								break;
+							case 'O':
+								cout << headerprefixstrings[7] << " OCTAL:" << "\n";
+								cout << "\n" << "Enter your number>";
+								cin >> stringinput;
+								cout << "="<< HexadecimalToOctal(stringinput) << "\n";
+								break;
+							case 'D':
+								cout << headerprefixstrings[7] << " DECIMAL:" << "\n";
+								cout << "\n" << "Enter your number>";
+								cin >> stringinput;
+								cout << "="<< HexadecimalToDecimal(stringinput) << "\n";
+								break;
+							default:
+								cout << displaystrings[1] << "\n";
+								break;
+						}
 						break;
 					default:
 						cout << displaystrings[1] << "\n";
