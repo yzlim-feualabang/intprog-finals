@@ -27,7 +27,7 @@ double RadiansToDegrees(double radians=0.0);
 //TRIGONOMETRY
 double PythagoreanTheorem(char missing='c', double num1=0.0, double num2=0.0);
 double LawOfSines(char missing='A', double num1=0.0, double num2=0.0, double num3=0.0);
-double LawOfCosines(char missing='c', double num1=0.0, double num2=0.0, double degrees=0.0);
+double LawOfCosines(char missing='c', double num1=0.0, double num2=0.0, double angle=0.0);
 
 //NUMBER SYSTEMS
 int DecimalToBinary(int decimal=0);
@@ -43,26 +43,28 @@ int HexadecimalToDecimal(string hexa="0");
 int HexadecimalToBinary(string hexa="0");
 int HexadecimalToOctal(string hexa="0");
 
+
+//MAIN FUNCTION
 int main() {
 	bool exit=false;
 	char choice_a, choice_b, choice_c, exitinput;
 	char charinput1,charinput2,charinput3;
 	int intinput1, intinput2, intinput3;
-	double doubleinput1, doubleinput2, doubleinput3,doubleinput4;
+	double doubleinput1, doubleinput2, doubleinput3, doubleinput4;
 	string stringinput,headerprefix,headersuffix;
-	cout << setw(32) << "CAFULI 4-IN-1 CALCULATOR" << "\n";
+	cout << setw(32) << "HACK U LATER CALCULATOR" << "\n";
 	do {
 		cout << "--------------------------------" << "\n";
-		cout << headerstrings[0] << "\n";
+		cout << headerstrings[0] << "\n"; //This is the main meu
 		cout << "[A] - Basic Arithmetic" << "\n";
 		cout << "[G] - Geometry" << "\n";
 		cout << "[T] - Trigonometry" << "\n";
 		cout << "[N] - Number Systems" << "\n";
 		cout << "\n" << displaystrings[0];
-		cin >> choice_a;
+		cin >> choice_a; //This allows the user to select an option by inputting a character
 		cout << "--------------------------------" << "\n";
-		switch(choice_a) {
-			case 'A':
+		switch(choice_a) { //This code checks if the inputted character is supported or not. If it is not supported, it will return an error.
+			case 'A': //This allows the user to select which type of calculation they want to do
 				cout << headerstrings[1] << "\n";
 				cout << "[A] - Addition" << "\n";
 				cout << "[S] - Subtraction" << "\n";
@@ -127,7 +129,7 @@ int main() {
 				cout << "--------------------------------" << "\n";
 				switch(choice_b) {
 					case 'P':
-						cout << "PERIMETERS:" << "\n";
+						cout << "PERIMETERS:" << "\n"; //This allows the user to choose which shape they are solving for
 						cout << "[s] - Perimeter of Square" << "\n";
 						cout << "[r] - Perimeter of Rectangle" << "\n";
 						cout << "[p] - Perimeter of Parallelogram" << "\n";
@@ -199,7 +201,7 @@ int main() {
 						cout << displaystrings[1] << "\n";
 						break;
 				}
-				if (choice_b == 'P' || choice_b == 'A') {
+				if (choice_b == 'P' || choice_b == 'A') { //This check makes things more convenient as switch(choice_c) is only needed once. Without this check, switch(choice_c) would be needed twice.
 					cout << "--------------------------------" << "\n";
 					switch(choice_c) {
 						case 'c': //CIRCLE
@@ -232,14 +234,14 @@ int main() {
 								cout << headerprefixstrings[1] << " RECTANGLE:" << "\n";
 								cout << "\n" << "Enter the rectangle's length>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the rectangle's width>";
+								cout << "Enter the rectangle's width>";
 								cin >> doubleinput2;
 								cout << "="<< Area(choice_c, doubleinput1, doubleinput2) << "\n";
 							} else if (choice_b == 'P') {
 								cout << headerprefixstrings[0] << " RECTANGLE:" << "\n";
 								cout << "\n" << "Enter the rectangle's length>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the rectangle's width>";
+								cout << "Enter the rectangle's width>";
 								cin >> doubleinput2;
 								cout << "="<< Perimeter(choice_c, doubleinput1, doubleinput2) << "\n";
 							} else {
@@ -251,14 +253,14 @@ int main() {
 								cout << headerprefixstrings[1] << " PARALLELOGRAM:" << "\n";
 								cout << "\n" << "Enter the parallelogram's base>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the parallelogram's height>";
+								cout << "Enter the parallelogram's height>";
 								cin >> doubleinput2;
 								cout << "="<< Area(choice_c, doubleinput1, doubleinput2) << "\n";
 							} else if (choice_b == 'P') {
 								cout << headerprefixstrings[0] << " PARALLELOGRAM:" << "\n";
 								cout << "\n" << "Enter the parallelogram's length>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the parallelogram's width>";
+								cout << "Enter the parallelogram's width>";
 								cin >> doubleinput2;
 								cout << "="<< Perimeter(choice_c, doubleinput1, doubleinput2) << "\n";
 							} else {
@@ -270,16 +272,16 @@ int main() {
 								cout << headerprefixstrings[1] << " TRIANGLE:" << "\n";
 								cout << "\n" << "Enter the triangle's base>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the triangle's height>";
+								cout << "Enter the triangle's height>";
 								cin >> doubleinput2;
 								cout << "="<< Area(choice_c, doubleinput1, doubleinput2) << "\n";
 							} else if (choice_b == 'P') {
 								cout << headerprefixstrings[0] << " TRIANGLE:" << "\n";
 								cout << "\n" << "Enter the triangle's side a>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the triangle's side b>";
+								cout << "Enter the triangle's side b>";
 								cin >> doubleinput2;
-								cout << "\n" << "Enter the triangle's side c>";
+								cout << "Enter the triangle's side c>";
 								cin >> doubleinput3;
 								cout << "="<< Perimeter(choice_c, doubleinput1, doubleinput2, doubleinput3) << "\n";
 							} else {
@@ -291,20 +293,20 @@ int main() {
 								cout << headerprefixstrings[1] << " TRAPEZOID:" << "\n";
 								cout << "\n" << "Enter the trapezoid's side a>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the trapezoid's side b>";
+								cout << "Enter the trapezoid's side b>";
 								cin >> doubleinput2;
-								cout << "\n" << "Enter the trapezoid's height>";
+								cout << "Enter the trapezoid's height>";
 								cin >> doubleinput3;
 								cout << "="<< Area(choice_c, doubleinput1, doubleinput2, doubleinput3) << "\n";
 							} else if (choice_b == 'P') {
 								cout << headerprefixstrings[0] << " TRAPEZOID:" << "\n";
 								cout << "\n" << "Enter the trapezoid's side a>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the trapezoid's side b>";
+								cout << "Enter the trapezoid's side b>";
 								cin >> doubleinput2;
-								cout << "\n" << "Enter the trapezoid's side c>";
+								cout << "Enter the trapezoid's side c>";
 								cin >> doubleinput3;
-								cout << "\n" << "Enter the trapezoid's side d>";
+								cout << "Enter the trapezoid's side d>";
 								cin >> doubleinput4;
 								cout << "="<< Perimeter(choice_c, doubleinput1, doubleinput2, doubleinput3, doubleinput4) << "\n";
 							} else {
@@ -316,7 +318,7 @@ int main() {
 								cout << headerprefixstrings[1] << " RHOMBUS:" << "\n";
 								cout << "\n" << "Enter the rhombus's diagonal a>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the rhombus's diagonal b>";
+								cout << "Enter the rhombus's diagonal b>";
 								cin >> doubleinput2;
 								cout << "="<< Area(choice_c, doubleinput1, doubleinput2) << "\n";
 							} else if (choice_b == 'P') {
@@ -371,18 +373,18 @@ int main() {
 								cout << headerprefixstrings[2] << " RECTANGULAR PRISM:" << "\n";
 								cout << "\n" << "Enter the rectangular prism's length>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the rectangular prism's width>";
+								cout << "Enter the rectangular prism's width>";
 								cin >> doubleinput2;
-								cout << "\n" << "Enter the rectangular prism's height>";
+								cout << "Enter the rectangular prism's height>";
 								cin >> doubleinput3;
 								cout << "="<< Volume(choice_c, doubleinput1, doubleinput2, doubleinput3) << "\n";
 							} else if (choice_b == 'S') {
 								cout << headerprefixstrings[3] << " RECTANGULAR PRISM:" << "\n";
 								cout << "\n" << "Enter the rectangular prism's length>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the rectangular prism's width>";
+								cout << "Enter the rectangular prism's width>";
 								cin >> doubleinput2;
-								cout << "\n" << "Enter the rectangular prism's height>";
+								cout << "Enter the rectangular prism's height>";
 								cin >> doubleinput3;
 								cout << "="<< SurfaceArea(choice_c, doubleinput1, doubleinput2, doubleinput3) << "\n";
 							} else {
@@ -394,12 +396,12 @@ int main() {
 								cout << headerprefixstrings[2] << " NON-RECTANGULAR PRISM:" << "\n";
 								cout << "\n" << "Enter the non-rectangular prism's base>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the non-rectangular prism's height>";
+								cout << "Enter the non-rectangular prism's height>";
 								cin >> doubleinput2;
 								cout << "="<< Volume(choice_c, doubleinput1, doubleinput2) << "\n";
 							} else if (choice_b == 'S') {
 								cout << headerprefixstrings[3] << " NON-RECTANGULAR PRISM:" << "\n";
-								cout << "\n" << "Enter the non-rectangular prism's base>";
+								cout << "Enter the non-rectangular prism's base>";
 								cin >> doubleinput1;
 								cout << "="<< SurfaceArea(choice_c, doubleinput1) << "\n";
 							} else {
@@ -411,14 +413,14 @@ int main() {
 								cout << headerprefixstrings[2] << " PYRAMID:" << "\n";
 								cout << "\n" << "Enter the pyramid's base>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the pyramid's height>";
+								cout << "Enter the pyramid's height>";
 								cin >> doubleinput2;
 								cout << "="<< Volume(choice_c, doubleinput1, doubleinput2) << "\n";
 							} else if (choice_b == 'S') {
 								cout << headerprefixstrings[3] << " PYRAMID:" << "\n";
 								cout << "\n" << "Enter the pyramid's base>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the pyramid's height>";
+								cout << "Enter the pyramid's height>";
 								cin >> doubleinput2;
 								cout << "="<< SurfaceArea(choice_c, doubleinput1, doubleinput2) << "\n";
 							} else {
@@ -430,14 +432,14 @@ int main() {
 								cout << headerprefixstrings[2] << " CONE:" << "\n";
 								cout << "\n" << "Enter the cone's radius>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the cone's height>";
+								cout << "Enter the cone's height>";
 								cin >> doubleinput2;
 								cout << "="<< Volume(choice_c, doubleinput1, doubleinput2) << "\n";
 							} else if (choice_b == 'S') {
 								cout << headerprefixstrings[3] << " CONE:" << "\n";
 								cout << "\n" << "Enter the cone's radius>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the cone's height>";
+								cout << "Enter the cone's height>";
 								cin >> doubleinput2;
 								cout << "="<< SurfaceArea(choice_c, doubleinput1, doubleinput2) << "\n";
 							} else {
@@ -464,18 +466,18 @@ int main() {
 								cout << headerprefixstrings[2] << " ELLIPSOID:" << "\n";
 								cout << "\n" << "Enter the ellipsoid's axis a>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the ellipsoid's axis b>";
+								cout << "Enter the ellipsoid's axis b>";
 								cin >> doubleinput2;
-								cout << "\n" << "Enter the ellipsoid's axis c>";
+								cout << "Enter the ellipsoid's axis c>";
 								cin >> doubleinput3;
 								cout << "="<< Volume(choice_c, doubleinput1, doubleinput2, doubleinput3) << "\n";
 							} else if (choice_b == 'S') {
 								cout << headerprefixstrings[3] << " ELLIPSOID:" << "\n";
 								cout << "\n" << "Enter the ellipsoid's axis a>";
 								cin >> doubleinput1;
-								cout << "\n" << "Enter the ellipsoid's axis b>";
+								cout << "Enter the ellipsoid's axis b>";
 								cin >> doubleinput2;
-								cout << "\n" << "Enter the ellipsoid's axis c>";
+								cout << "Enter the ellipsoid's axis c>";
 								cin >> doubleinput3;
 								cout << "="<< SurfaceArea(choice_c, doubleinput1, doubleinput2, doubleinput3) << "\n";
 							} else {
@@ -490,7 +492,7 @@ int main() {
 				break;
 			case 'T':
 				cout << headerstrings[3] << "\n";
-				cout << "[S] - Sine" << "\n"; //NOTE: ALLOW USER TO PICK WHETHER THEY WANT TO INPUT DEGREES OR RADIANS
+				cout << "[S] - Sine" << "\n";
 				cout << "[C] - Cosine" << "\n";
 				cout << "[T] - Tangent" << "\n";
 				cout << "[P] - Pythagorean Theorem" << "\n";
@@ -499,7 +501,7 @@ int main() {
 				cout << "\n" << displaystrings[0];
 				cin >> choice_b;
 				cout << "--------------------------------" << "\n";
-				if (choice_b == 'S' || choice_b == 'C' || choice_b == 'T') {
+				if (choice_b == 'S' || choice_b == 'C' || choice_b == 'T') { //This will allow the user to decide whether they will input a value in degrees or a value in radians
 					switch(choice_b) {
 						case 'S':
 							cout << "SINE:" << "\n";
@@ -518,7 +520,7 @@ int main() {
 					cout << "\n" << "What is your input in?>";
 					cin >> choice_c;
 					cout << "--------------------------------" << "\n";
-					if (choice_c == 'D' || choice_c == 'R') {
+					if (choice_c == 'D' || choice_c == 'R') { //This check allows for a more organized code
 						if (choice_c == 'D') {
 							headersuffix = headersuffixstrings[1];
 						} else {
@@ -571,7 +573,7 @@ int main() {
 				}
 				else {
 					switch(choice_b) {
-						case 'P':
+						case 'P': //This allows the user to choose which value they are solving for
 							cout << "PYTHAGOREAN THEOREM:" << "\n";
 							cout << "[a] - Calculate for side a" << "\n";
 							cout << "[b] - Calculate for side b" << "\n";
@@ -587,6 +589,44 @@ int main() {
 							cout << "[B] - Calculate for angle B" << "\n";
 							cout << "\n" << "What are you calculating for?>";
 							cin >> choice_c;
+							switch(choice_c) {
+								case 'a':
+									cout << "\n" << "Enter side b>";
+									cin >> doubleinput1;
+									cout << "Enter angle A>";
+									cin >> doubleinput2;
+									cout << "Enter angle B>";
+									cin >> doubleinput3;
+									break;
+								case 'b':
+									cout << "\n" << "Enter side a>";
+									cin >> doubleinput1;
+									cout << "Enter angle A>";
+									cin >> doubleinput2;
+									cout << "Enter angle B>";
+									cin >> doubleinput3;
+									break;
+								case 'A':
+									cout << "\n" << "Enter side a>";
+									cin >> doubleinput1;
+									cout << "Enter side b>";
+									cin >> doubleinput2;
+									cout << "Enter angle B>";
+									cin >> doubleinput3;
+									break;
+								case 'B':
+									cout << "\n" << "Enter side a>";
+									cin >> doubleinput1;
+									cout << "Enter side b>";
+									cin >> doubleinput2;
+									cout << "Enter angle A>";
+									cin >> doubleinput3;
+									break;
+								default:
+									cout << displaystrings[1] << "\n";
+									break;
+							}
+							cout << "=" << LawOfSines(choice_c, doubleinput1, doubleinput2, doubleinput3) << "\n";
 							break;
 						case 'O':
 							cout << "LAW OF COSINES:" << "\n";
@@ -600,6 +640,50 @@ int main() {
 							cout << displaystrings[1] << "\n";
 							break;
 					}
+					if (choice_b == 'P' || choice_b == 'O') { //Since 'P' and 'O' require the exact same inputs, this check is done for convenience.
+						switch(choice_c) {
+							case 'a':
+								cout << "Enter side b>";
+								cin >> doubleinput1;
+								cout << "Enter side c>";
+								cin >> doubleinput2;
+								if (choice_b == 'O') {
+									cout << "Enter angle A>";
+									cin >> doubleinput3;
+								}
+								break;
+							case 'b':
+								cout << "Enter side a>";
+								cin >> doubleinput1;
+								cout << "Enter side c>";
+								cin >> doubleinput2;
+								if (choice_b == 'O') {
+									cout << "Enter angle B>";
+									cin >> doubleinput3;
+								}
+								break;
+							case 'c':
+								cout << "Enter side a>";
+								cin >> doubleinput1;
+								cout << "Enter side b>";
+								cin >> doubleinput2;
+								if (choice_b == 'O') {
+									cout << "Enter angle C>";
+									cin >> doubleinput3;
+								}
+								break;
+							default:
+								cout << displaystrings[1] << "\n";
+								break;
+						}
+						cout << "=";
+						if (choice_b == 'P') {
+							cout << PythagoreanTheorem(choice_c, doubleinput1, doubleinput2);
+						} else {
+							cout << LawOfCosines(choice_c, doubleinput1, doubleinput2, doubleinput3);
+						}
+						cout << "\n";
+					}
 				}
 				break;
 			case 'N':
@@ -612,7 +696,7 @@ int main() {
 				cin >> choice_b;
 				cout << "--------------------------------" << "\n";
 				switch(choice_b) {
-					case 'B':
+					case 'B': //This allows the user to choose to which number system they will convert their number to
 						cout << "CONVERT BINARY NUMBER:" << "\n";
 						cout << "[O] - Convert to Octal" << "\n";
 						cout << "[D] - Convert to Decimal" << "\n";
@@ -741,7 +825,7 @@ int main() {
 						}
 						break;
 					default:
-						cout << displaystrings[1] << "\n";
+						cout << displaystrings[1] << "\n"; //This is the error that gets returned if the user inputted an unsupported character
 						break;
 				}
 				break;
@@ -912,7 +996,7 @@ double LawOfSines(char missing, double num1, double num2, double num3) {
 	}
 }
 
-double LawOfCosines(char missing, double num1, double num2, double num3, double angle) {
+double LawOfCosines(char missing, double num1, double num2, double angle) {
 	double a,b,c,sqr,radians;
 	switch(missing) {
 		case 'a':
