@@ -337,14 +337,49 @@ int main() {
 					cout << "--------------------------------" << "\n";
 					switch(choice_c) {
 						case 'c':
+							if (choice_b == 'V') {
+								cout << headerprefixstrings[2] << " CUBE:" << "\n";
+								cout << "\n" << "Enter the cube's side>";
+								cin >> doubleinput1;
+								cout << "="<< Volume(choice_c, doubleinput1) << "\n";
+							} else if (choice_b == 'S') {
+								cout << headerprefixstrings[2] << " CUBE:" << "\n";
+								cout << "\n" << "Enter the cube's side>";
+								cin >> doubleinput1;
+								cout << "="<< SurfaceArea(choice_c, doubleinput1) << "\n";
+							} else {
+								cout << displaystrings[1] << "\n";
+							}
+							break;
 						case 's':
+							if (choice_b == 'V') {
+								cout << headerprefixstrings[2] << " SPHERE:" << "\n";
+								cout << "\n" << "Enter the sphere's diameter>";
+								cin >> doubleinput1;
+								cout << "="<< Volume(choice_c, doubleinput1/2) << "\n";
+							} else if (choice_b == 'S') {
+								cout << headerprefixstrings[2] << " SPHERE:" << "\n";
+								cout << "\n" << "Enter the sphere's diameter>";
+								cin >> doubleinput1;
+								cout << "="<< SurfaceArea(choice_c, doubleinput1/2) << "\n";
+							} else {
+								cout << displaystrings[1] << "\n";
+							}
+							break;
 						case 'r':
+							break;
 						case 'n':
+							break;
 						case 'p':
+							break;
 						case 'P':
+							break;
 						case 'C':
+							break;
 						case 'h':
+							break;
 						case 'e':
+							break;
 						default:
 							cout << displaystrings[1] << "\n";
 							break;
