@@ -115,7 +115,7 @@ int main() {
 						break;
 				}
 				break;
-			case 'G':
+			case 'G': //Some of these choices have sub-choices, while others do not
 				cout << headerstrings[2] << "\n";
 				cout << "[P] - Perimeters" << "\n";
 				cout << "[C] - Circumference" << "\n";
@@ -130,7 +130,7 @@ int main() {
 				switch(choice_b) {
 					case 'P':
 						cout << "PERIMETERS:" << "\n"; //This allows the user to choose which shape they are solving for
-						cout << "[s] - Perimeter of Square" << "\n";
+						cout << "[s] - Perimeter of Square" << "\n"; //These are the subchoices
 						cout << "[r] - Perimeter of Rectangle" << "\n";
 						cout << "[p] - Perimeter of Parallelogram" << "\n";
 						cout << "[t] - Perimeter of Triangle" << "\n";
@@ -180,13 +180,13 @@ int main() {
 						cin >> choice_c;
 						break;
 					case 'C':
-						cout << "CIRCUMFERENCE OF CIRCLE:" << "\n";
+						cout << "CIRCUMFERENCE OF CIRCLE:" << "\n"; //Since the perimeter function doesn't support circle, this uses a separate function to calculate the circle's circumference
 						cout << "\n" << "Enter the circle's diameter>";
 						cin >> doubleinput1;
 						cout << "="<< Circumference(doubleinput1/2) << "\n";
 						break;
 					case 'D':
-						cout << "DEGREES TO RADIANS:" << "\n";
+						cout << "DEGREES TO RADIANS:" << "\n"; //One could argue that the degrees-to-radians and the radians-to-degrees should be in trigonometry, but these functions focus more on angles than actual trigonometry
 						cout << "\n" << "Enter your angle>";
 						cin >> doubleinput1;
 						cout << "="<< DegreesToRadians(doubleinput1) << "\n";
@@ -205,7 +205,7 @@ int main() {
 					cout << "--------------------------------" << "\n";
 					switch(choice_c) {
 						case 'c': //CIRCLE
-							if (choice_b == 'A') {
+							if (choice_b == 'A') { //Since the perimter function doesn't support circle, this check only checks for area
 								cout << headerprefixstrings[1] << " CIRCLE:" << "\n";
 								cout << "\n" << "Enter the circle's diameter>";
 								cin >> doubleinput1;
@@ -215,7 +215,7 @@ int main() {
 							}
 							break;
 						case 's': //SQUARE
-							if (choice_b == 'A') {
+							if (choice_b == 'A') { //This check checks whether to compute for area or perimeter
 								cout << headerprefixstrings[1] << " SQUARE:" << "\n";
 								cout << "\n" << "Enter the square's side>";
 								cin >> doubleinput1;
@@ -339,7 +339,7 @@ int main() {
 					cout << "--------------------------------" << "\n";
 					switch(choice_c) {
 						case 'c': //CUBE
-							if (choice_b == 'V') {
+							if (choice_b == 'V') { //This check checks whether to compute for volume or surface area
 								cout << headerprefixstrings[2] << " CUBE:" << "\n";
 								cout << "\n" << "Enter the cube's side>";
 								cin >> doubleinput1;
@@ -491,7 +491,7 @@ int main() {
 				}
 				break;
 			case 'T':
-				cout << headerstrings[3] << "\n";
+				cout << headerstrings[3] << "\n"; //This allows the user to choose trigonometric function or formula they will use
 				cout << "[S] - Sine" << "\n";
 				cout << "[C] - Cosine" << "\n";
 				cout << "[T] - Tangent" << "\n";
@@ -687,7 +687,7 @@ int main() {
 				}
 				break;
 			case 'N':
-				cout << headerstrings[4] << "\n";
+				cout << headerstrings[4] << "\n"; //This allows the user to choose which number system they will convert
 				cout << "[B] - Convert Binary Number" << "\n";
 				cout << "[O] - Convert Octal Number" << "\n";
 				cout << "[D] - Convert Decimal Number" << "\n";
