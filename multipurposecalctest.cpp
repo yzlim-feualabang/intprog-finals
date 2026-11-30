@@ -343,7 +343,7 @@ int main() {
 								cin >> doubleinput1;
 								cout << "="<< Volume(choice_c, doubleinput1) << "\n";
 							} else if (choice_b == 'S') {
-								cout << headerprefixstrings[2] << " CUBE:" << "\n";
+								cout << headerprefixstrings[3] << " CUBE:" << "\n";
 								cout << "\n" << "Enter the cube's side>";
 								cin >> doubleinput1;
 								cout << "="<< SurfaceArea(choice_c, doubleinput1) << "\n";
@@ -358,7 +358,7 @@ int main() {
 								cin >> doubleinput1;
 								cout << "="<< Volume(choice_c, doubleinput1/2) << "\n";
 							} else if (choice_b == 'S') {
-								cout << headerprefixstrings[2] << " SPHERE:" << "\n";
+								cout << headerprefixstrings[3] << " SPHERE:" << "\n";
 								cout << "\n" << "Enter the sphere's diameter>";
 								cin >> doubleinput1;
 								cout << "="<< SurfaceArea(choice_c, doubleinput1/2) << "\n";
@@ -366,17 +366,121 @@ int main() {
 								cout << displaystrings[1] << "\n";
 							}
 							break;
-						case 'n': //NONRECTANGULAR PRISM
-							break;
 						case 'p': //RECTANGULAR PRISM
+							if (choice_b == 'V') {
+								cout << headerprefixstrings[2] << " RECTANGULAR PRISM:" << "\n";
+								cout << "\n" << "Enter the rectangular prism's length>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the rectangular prism's width>";
+								cin >> doubleinput2;
+								cout << "\n" << "Enter the rectangular prism's height>";
+								cin >> doubleinput3;
+								cout << "="<< Volume(choice_c, doubleinput1, doubleinput2, doubleinput3) << "\n";
+							} else if (choice_b == 'S') {
+								cout << headerprefixstrings[3] << " RECTANGULAR PRISM:" << "\n";
+								cout << "\n" << "Enter the rectangular prism's length>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the rectangular prism's width>";
+								cin >> doubleinput2;
+								cout << "\n" << "Enter the rectangular prism's height>";
+								cin >> doubleinput3;
+								cout << "="<< SurfaceArea(choice_c, doubleinput1, doubleinput2, doubleinput3) << "\n";
+							} else {
+								cout << displaystrings[1] << "\n";
+							}
+							break;
+						case 'n': //NONRECTANGULAR PRISM
+							if (choice_b == 'V') {
+								cout << headerprefixstrings[2] << " NON-RECTANGULAR PRISM:" << "\n";
+								cout << "\n" << "Enter the non-rectangular prism's base>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the non-rectangular prism's height>";
+								cin >> doubleinput2;
+								cout << "="<< Volume(choice_c, doubleinput1, doubleinput2) << "\n";
+							} else if (choice_b == 'S') {
+								cout << headerprefixstrings[3] << " NON-RECTANGULAR PRISM:" << "\n";
+								cout << "\n" << "Enter the non-rectangular prism's base>";
+								cin >> doubleinput1;
+								cout << "="<< SurfaceArea(choice_c, doubleinput1) << "\n";
+							} else {
+								cout << displaystrings[1] << "\n";
+							}
 							break;
 						case 'P': //PYRAMID
+							if (choice_b == 'V') {
+								cout << headerprefixstrings[2] << " PYRAMID:" << "\n";
+								cout << "\n" << "Enter the pyramid's base>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the pyramid's height>";
+								cin >> doubleinput2;
+								cout << "="<< Volume(choice_c, doubleinput1, doubleinput2) << "\n";
+							} else if (choice_b == 'S') {
+								cout << headerprefixstrings[3] << " PYRAMID:" << "\n";
+								cout << "\n" << "Enter the pyramid's base>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the pyramid's height>";
+								cin >> doubleinput2;
+								cout << "="<< SurfaceArea(choice_c, doubleinput1, doubleinput2) << "\n";
+							} else {
+								cout << displaystrings[1] << "\n";
+							}
 							break;
 						case 'C': //CONE
+							if (choice_b == 'V') {
+								cout << headerprefixstrings[2] << " CONE:" << "\n";
+								cout << "\n" << "Enter the cone's radius>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the cone's height>";
+								cin >> doubleinput2;
+								cout << "="<< Volume(choice_c, doubleinput1, doubleinput2) << "\n";
+							} else if (choice_b == 'S') {
+								cout << headerprefixstrings[3] << " CONE:" << "\n";
+								cout << "\n" << "Enter the cone's radius>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the cone's height>";
+								cin >> doubleinput2;
+								cout << "="<< SurfaceArea(choice_c, doubleinput1, doubleinput2) << "\n";
+							} else {
+								cout << displaystrings[1] << "\n";
+							}
 							break;
 						case 'h': //HEMISPHERE
+							if (choice_b == 'V') {
+								cout << headerprefixstrings[2] << " HEMISPHERE:" << "\n";
+								cout << "\n" << "Enter the hemisphere's diameter>";
+								cin >> doubleinput1;
+								cout << "="<< Volume(choice_c, doubleinput1/2) << "\n";
+							} else if (choice_b == 'S') {
+								cout << headerprefixstrings[3] << " HEMISPHERE:" << "\n";
+								cout << "\n" << "Enter the hemisphere's diameter>";
+								cin >> doubleinput1;
+								cout << "="<< SurfaceArea(choice_c, doubleinput1/2) << "\n";
+							} else {
+								cout << displaystrings[1] << "\n";
+							}
 							break;
 						case 'e': //ELLIPSOID
+							if (choice_b == 'V') {
+								cout << headerprefixstrings[2] << " ELLIPSOID:" << "\n";
+								cout << "\n" << "Enter the ellipsoid's axis a>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the ellipsoid's axis b>";
+								cin >> doubleinput2;
+								cout << "\n" << "Enter the ellipsoid's axis c>";
+								cin >> doubleinput3;
+								cout << "="<< Volume(choice_c, doubleinput1, doubleinput2, doubleinput3) << "\n";
+							} else if (choice_b == 'S') {
+								cout << headerprefixstrings[3] << " ELLIPSOID:" << "\n";
+								cout << "\n" << "Enter the ellipsoid's axis a>";
+								cin >> doubleinput1;
+								cout << "\n" << "Enter the ellipsoid's axis b>";
+								cin >> doubleinput2;
+								cout << "\n" << "Enter the ellipsoid's axis c>";
+								cin >> doubleinput3;
+								cout << "="<< SurfaceArea(choice_c, doubleinput1, doubleinput2, doubleinput3) << "\n";
+							} else {
+								cout << displaystrings[1] << "\n";
+							}
 							break;
 						default:
 							cout << displaystrings[1] << "\n";
