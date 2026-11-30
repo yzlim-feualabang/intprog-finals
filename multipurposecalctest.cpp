@@ -202,7 +202,7 @@ int main() {
 				if (choice_b == 'P' || choice_b == 'A') {
 					cout << "--------------------------------" << "\n";
 					switch(choice_c) {
-						case 'c':
+						case 'c': //CIRCLE
 							if (choice_b == 'A') {
 								cout << headerprefixstrings[1] << " CIRCLE:" << "\n";
 								cout << "\n" << "Enter the circle's diameter>";
@@ -212,7 +212,7 @@ int main() {
 								cout << displaystrings[1] << "\n";
 							}
 							break;
-						case 's':
+						case 's': //SQUARE
 							if (choice_b == 'A') {
 								cout << headerprefixstrings[1] << " SQUARE:" << "\n";
 								cout << "\n" << "Enter the square's side>";
@@ -227,7 +227,7 @@ int main() {
 								cout << displaystrings[1] << "\n";
 							}
 							break;
-						case 'r':
+						case 'r': //RECTANGLE
 							if (choice_b == 'A') {
 								cout << headerprefixstrings[1] << " RECTANGLE:" << "\n";
 								cout << "\n" << "Enter the rectangle's length>";
@@ -246,7 +246,7 @@ int main() {
 								cout << displaystrings[1] << "\n";
 							}
 							break;
-						case 'p':
+						case 'p': //PARALLELOGRAM
 							if (choice_b == 'A') {
 								cout << headerprefixstrings[1] << " PARALLELOGRAM:" << "\n";
 								cout << "\n" << "Enter the parallelogram's base>";
@@ -265,7 +265,7 @@ int main() {
 								cout << displaystrings[1] << "\n";
 							}
 							break;
-						case 't':
+						case 't': //TRIANGLE
 							if (choice_b == 'A') {
 								cout << headerprefixstrings[1] << " TRIANGLE:" << "\n";
 								cout << "\n" << "Enter the triangle's base>";
@@ -286,7 +286,7 @@ int main() {
 								cout << displaystrings[1] << "\n";
 							}
 							break;
-						case 'T':
+						case 'T': //TRAPEZOID
 							if (choice_b == 'A') {
 								cout << headerprefixstrings[1] << " TRAPEZOID:" << "\n";
 								cout << "\n" << "Enter the trapezoid's side a>";
@@ -311,7 +311,7 @@ int main() {
 								cout << displaystrings[1] << "\n";
 							}
 							break;
-						case 'R':
+						case 'R': //RHOMBUS
 							if (choice_b == 'A') {
 								cout << headerprefixstrings[1] << " RHOMBUS:" << "\n";
 								cout << "\n" << "Enter the rhombus's diagonal a>";
@@ -336,7 +336,7 @@ int main() {
 				if (choice_b == 'V' || choice_b == 'S') {
 					cout << "--------------------------------" << "\n";
 					switch(choice_c) {
-						case 'c':
+						case 'c': //CUBE
 							if (choice_b == 'V') {
 								cout << headerprefixstrings[2] << " CUBE:" << "\n";
 								cout << "\n" << "Enter the cube's side>";
@@ -351,7 +351,7 @@ int main() {
 								cout << displaystrings[1] << "\n";
 							}
 							break;
-						case 's':
+						case 's': //SPHERE
 							if (choice_b == 'V') {
 								cout << headerprefixstrings[2] << " SPHERE:" << "\n";
 								cout << "\n" << "Enter the sphere's diameter>";
@@ -366,19 +366,17 @@ int main() {
 								cout << displaystrings[1] << "\n";
 							}
 							break;
-						case 'r':
+						case 'n': //NONRECTANGULAR PRISM
 							break;
-						case 'n':
+						case 'p': //RECTANGULAR PRISM
 							break;
-						case 'p':
+						case 'P': //PYRAMID
 							break;
-						case 'P':
+						case 'C': //CONE
 							break;
-						case 'C':
+						case 'h': //HEMISPHERE
 							break;
-						case 'h':
-							break;
-						case 'e':
+						case 'e': //ELLIPSOID
 							break;
 						default:
 							cout << displaystrings[1] << "\n";
