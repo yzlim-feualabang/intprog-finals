@@ -928,7 +928,7 @@ int OctalToDecimal(int octal) {
 	if (octal == 0) {
 		return 0;
 	}
-	return (octal % 10) + 8 * BinaryToDecimal(octal/10);
+	return (octal % 10) + 8 * OctalToDecimal(octal/10);
 }
 
 string OctalToHexadecimal(int octal) {
