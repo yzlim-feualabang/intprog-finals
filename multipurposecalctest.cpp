@@ -126,7 +126,7 @@ int main() {
 						cout << "POWER ROOT:" << "\n";
 						cout << "\n" << "Enter two numbers>";
 						cin >> doubleinput1 >> doubleinput2;
-						cout << doubleinput1 << "v" << doubleinput2 << "\n";
+						cout << doubleinput2 << "v" << doubleinput1 << "\n";
 						cout << "="<< pow(doubleinput1, (1/doubleinput2)) << "\n";
 						break;
 					default:
