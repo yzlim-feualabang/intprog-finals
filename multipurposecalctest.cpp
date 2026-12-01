@@ -55,7 +55,7 @@ int main() {
 	int intinput1, intinput2, intinput3;
 	double doubleinput1, doubleinput2, doubleinput3, doubleinput4;
 	string stringinput,headerprefix,headersuffix;
-	cout << setw(32) << "HACK U LATER CALCULATOR" << "\n";
+	cout << setw(28) << "HACK U LATER CALCULATOR" << "\n";
 	do {
 		cout << "--------------------------------" << "\n";
 		cout << headerstrings[0] << "\n"; //This is the main meu
