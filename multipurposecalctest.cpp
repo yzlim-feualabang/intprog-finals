@@ -999,14 +999,14 @@ double LawOfSines(char missing, double num1, double num2, double num3) {
 			a = num1;
 			b = num2;
 			B = DegreesToRadians(num3);
-			A = asin((a*sin(B))/b);
+			A = RadiansToDegrees(asin((a*sin(B))/b));
 			return A;
 			break;
 		case 'B':
 			a = num1;
 			b = num2;
 			A = DegreesToRadians(num3);
-			B = asin((b*sin(A))/a);
+			B = RadiansToDegrees(asin((b*sin(A))/a));
 			return B;
 			break;
 		default:
