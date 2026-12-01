@@ -118,16 +118,16 @@ int main() {
 					case 'P':
 						cout << "POWER:" << "\n";
 						cout << "\n" << "Enter two numbers>";
-						cin >> intinput1 >> intinput2;
-						cout << intinput1 << "%" << intinput2 << "\n";
-						cout << "="<< pow(intinput1, intinput2) << "\n";
+						cin >> doubleinput1 >> doubleinput2;
+						cout << doubleinput1 << "^" << doubleinput2 << "\n";
+						cout << "="<< pow(doubleinput1, doubleinput2) << "\n";
 						break;
 					case 'R':
 						cout << "POWER ROOT:" << "\n";
 						cout << "\n" << "Enter two numbers>";
-						cin >> intinput1 >> intinput2;
-						cout << intinput1 << "%" << intinput2 << "\n";
-						cout << "="<< pow(intinput1, (1/intinput2)) << "\n";
+						cin >> doubleinput1 >> doubleinput2;
+						cout << doubleinput1 << "v" << doubleinput2 << "\n";
+						cout << "="<< pow(doubleinput1, (1/doubleinput2)) << "\n";
 						break;
 					default:
 						cout << displaystrings[1] << "\n";
