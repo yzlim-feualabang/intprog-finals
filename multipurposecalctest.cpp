@@ -877,7 +877,7 @@ double DegreesToRadians(double degrees) {
 
 double RadiansToDegrees(double radians) {
 	double degrees;
-	radians = radians * (180.00/pi);
+	degrees = radians * (180.00/pi);
 	return degrees;
 }
 
