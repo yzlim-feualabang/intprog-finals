@@ -73,7 +73,9 @@ int main() {
 				cout << "[S] - Subtraction" << "\n";
 				cout << "[M] - Multiplication" << "\n";
 				cout << "[D] - Division" << "\n";
-				cout << "[R] - Modulus/Get Remainder" << "\n";
+				cout << "[Q] - Modulus/Get Remainder" << "\n";
+				cout << "[P] - Power" << "\n";
+				cout << "[R] - Power Root" << "\n";
 				cout << "\n" << displaystrings[0];
 				cin >> choice_b;
 				cout << "--------------------------------" << "\n";
@@ -106,12 +108,26 @@ int main() {
 						cout << doubleinput1 << "/" << doubleinput2 << "\n";
 						cout << "="<< doubleinput1 * doubleinput2 << "\n";
 						break;
-					case 'R':
+					case 'Q':
 						cout << "MODULUS/GET REMAINDER:" << "\n";
 						cout << "\n" << "Enter two numbers>";
 						cin >> intinput1 >> intinput2;
 						cout << intinput1 << "%" << intinput2 << "\n";
 						cout << "="<< intinput1 % intinput2 << "\n";
+						break;
+					case 'P':
+						cout << "POWER:" << "\n";
+						cout << "\n" << "Enter two numbers>";
+						cin >> intinput1 >> intinput2;
+						cout << intinput1 << "%" << intinput2 << "\n";
+						cout << "="<< pow(intinput1, intinput2) << "\n";
+						break;
+					case 'R':
+						cout << "POWER ROOT:" << "\n";
+						cout << "\n" << "Enter two numbers>";
+						cin >> intinput1 >> intinput2;
+						cout << intinput1 << "%" << intinput2 << "\n";
+						cout << "="<< pow(intinput1, (1/intinput2)) << "\n";
 						break;
 					default:
 						cout << displaystrings[1] << "\n";
