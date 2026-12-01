@@ -106,7 +106,7 @@ int main() {
 						cout << "\n" << "Enter two numbers>";
 						cin >> doubleinput1 >> doubleinput2;
 						cout << doubleinput1 << "/" << doubleinput2 << "\n";
-						cout << "="<< doubleinput1 * doubleinput2 << "\n";
+						cout << "="<< doubleinput1 / doubleinput2 << "\n";
 						break;
 					case 'Q':
 						cout << "MODULUS/GET REMAINDER:" << "\n";
